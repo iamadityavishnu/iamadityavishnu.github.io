@@ -7,6 +7,8 @@ import { useState, useRef } from "react";
 import data from "@/data/portfolio.json";
 import Layout from "@/components/Layout";
 import { getAllPosts } from "@/lib/posts";
+import { getAllApps } from "@/lib/apps";
+import AppPod from "@/components/AppPod";
 
 const SITE_URL = "https://iamadityavishnu.github.io";
 const fullName = `${data.profile.firstName} ${data.profile.lastName}`;
@@ -71,10 +73,10 @@ function ExperienceCard({ role }) {
 export async function getStaticProps() {
     const posts = getAllPosts();
     const latestPost = posts.length > 0 ? posts[0] : null;
-    return { props: { latestPost, posts } };
+    return { props: { latestPost, posts, apps: getAllApps() } };
 }
 
-export default function Home({ latestPost, posts }) {
+export default function Home({ latestPost, posts, apps }) {
     const jsonLd = {
         "@context": "https://schema.org",
         "@type": "Person",
@@ -233,7 +235,7 @@ export default function Home({ latestPost, posts }) {
                 )}
 
                 {/* Featured Post */}
-                <div className="mb-24">
+                <div className={apps.length > 0 ? "mb-6" : "mb-24"}>
                     <Link
                         href="/blog/prompt-to-video-generator"
                         className="group block border border-slate-200 dark:border-slate-800 hover:border-primary dark:hover:border-primary transition-colors duration-200"
@@ -255,6 +257,15 @@ export default function Home({ latestPost, posts }) {
                         </div>
                     </Link>
                 </div>
+
+                {/* Apps */}
+                {apps.length > 0 && (
+                    <div className="mb-24 space-y-6">
+                        {apps.map((app) => (
+                            <AppPod key={app.slug} app={app} />
+                        ))}
+                    </div>
+                )}
 
                 {/* Experience Section */}
                 <section id="work" className="mb-32 scroll-mt-24">

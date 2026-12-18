@@ -64,6 +64,7 @@ export default function Layout({ children }) {
                     <nav className="hidden md:flex items-center gap-8">
                         <Link className="text-sm font-semibold hover:text-primary transition-colors uppercase tracking-widest" href="/#work">Work</Link>
                         <Link className="text-sm font-semibold hover:text-primary transition-colors uppercase tracking-widest" href="/#projects">Projects</Link>
+                        <Link className="text-sm font-semibold hover:text-primary transition-colors uppercase tracking-widest" href="/apps">Apps</Link>
                         <Link className="text-sm font-semibold hover:text-primary transition-colors uppercase tracking-widest" href="/blog">Blog</Link>
                         <Link className="text-sm font-semibold hover:text-primary transition-colors uppercase tracking-widest" href="/agents">Agents</Link>
                         <Link className="text-sm font-semibold hover:text-primary transition-colors uppercase tracking-widest" href="/#contact">Contact</Link>
@@ -103,6 +104,7 @@ export default function Layout({ children }) {
                     <nav className="flex flex-col items-center justify-center gap-8 pt-20">
                         <Link onClick={closeMenu} className="text-2xl font-extrabold tracking-tight hover:text-primary transition-colors" href="/#work">Work</Link>
                         <Link onClick={closeMenu} className="text-2xl font-extrabold tracking-tight hover:text-primary transition-colors" href="/#projects">Projects</Link>
+                        <Link onClick={closeMenu} className="text-2xl font-extrabold tracking-tight hover:text-primary transition-colors" href="/apps">Apps</Link>
                         <Link onClick={closeMenu} className="text-2xl font-extrabold tracking-tight hover:text-primary transition-colors" href="/blog">Blog</Link>
                         <Link onClick={closeMenu} className="text-2xl font-extrabold tracking-tight hover:text-primary transition-colors" href="/agents">Agents</Link>
                         <Link onClick={closeMenu} className="text-2xl font-extrabold tracking-tight hover:text-primary transition-colors" href="/#contact">Contact</Link>

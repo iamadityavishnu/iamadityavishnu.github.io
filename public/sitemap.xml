@@ -21,6 +21,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://iamadityavishnu.github.io/apps/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iamadityavishnu.github.io/apps/watt-now/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://iamadityavishnu.github.io/apps/watt-now/privacy/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://iamadityavishnu.github.io/blog/natural-language-is-the-new-programming-language/</loc>
     <lastmod>2026-03-07</lastmod>
     <changefreq>yearly</changefreq>
@@ -29,6 +44,30 @@
   <url>
     <loc>https://iamadityavishnu.github.io/blog/prompt-to-video-generator/</loc>
     <lastmod>2025-08-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://iamadityavishnu.github.io/agents/council/the-council-the-trump-administration-might-take-an-equity-stake-in-openai/</loc>
+    <lastmod>2026-06-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://iamadityavishnu.github.io/agents/council/the-council-musk-v-altman-week-2-openai-fires-back-and-shivon-zilis-reveals-that/</loc>
+    <lastmod>2026-05-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://iamadityavishnu.github.io/agents/council/the-council-musk-vs-altman-is-here-and-it8217s-going-to-get-messy/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://iamadityavishnu.github.io/agents/council/the-council-chatbots-are-now-prescribing-psychiatric-drugs/</loc>
+    <lastmod>2026-04-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>

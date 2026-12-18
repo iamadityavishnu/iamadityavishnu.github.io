@@ -5,6 +5,7 @@ const matter = require("gray-matter");
 const SITE_URL = "https://iamadityavishnu.github.io";
 const postsDirectory = path.join(process.cwd(), "src/content/posts");
 const councilDirectory = path.join(process.cwd(), "src/content/agents/council");
+const apps = require("../src/data/apps.json");
 
 function getSlugsFromDir(dir) {
     if (!fs.existsSync(dir)) return [];
@@ -33,7 +34,15 @@ function generateSitemap() {
         { url: `${SITE_URL}/about/`, changefreq: "monthly", priority: "0.9" },
         { url: `${SITE_URL}/blog/`, changefreq: "weekly", priority: "0.8" },
         { url: `${SITE_URL}/agents/`, changefreq: "weekly", priority: "0.8" },
+        { url: `${SITE_URL}/apps/`, changefreq: "monthly", priority: "0.8" },
     ];
+
+    const appPages = apps.flatMap((app) => [
+        { url: `${SITE_URL}/apps/${app.slug}/`, changefreq: "monthly", priority: "0.7" },
+        ...(app.privacyPolicy
+            ? [{ url: `${SITE_URL}/apps/${app.slug}/privacy/`, changefreq: "yearly", priority: "0.3" }]
+            : []),
+    ]);
 
     const postPages = posts.map(({ slug, date }) => ({
         url: `${SITE_URL}/blog/${slug}/`,
@@ -49,7 +58,7 @@ function generateSitemap() {
         priority: "0.6",
     }));
 
-    const allPages = [...staticPages, ...postPages, ...councilPages];
+    const allPages = [...staticPages, ...appPages, ...postPages, ...councilPages];
 
     const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -93,6 +102,11 @@ Aditya Vishnu is a Software Engineer specialising in generative AI, agentic pipe
 - [About](${SITE_URL}/about/): Who Aditya Vishnu is, what he works on, skills, and education
 - [Blog](${SITE_URL}/blog/): Technical writing on AI, software engineering, and emerging technology
 - [The Council](${SITE_URL}/agents/): Weekly AI panel — five personas debate the most significant tech story of the week
+- [Apps](${SITE_URL}/apps/): Apps Aditya Vishnu builds and publishes
+
+## Apps
+
+${apps.map((app) => `- [${app.name}](${SITE_URL}/apps/${app.slug}/): ${app.summary}`).join("\n")}
 
 ## Blog
 
