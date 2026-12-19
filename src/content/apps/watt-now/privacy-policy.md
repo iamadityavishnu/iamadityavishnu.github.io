@@ -1,6 +1,6 @@
 # Privacy Policy for Watt Now
 
-**Effective date:** 18 December 2026
+**Effective date:** 19 December 2026
 
 Watt Now is an Android app that helps you track your home electricity use and estimate your
 bill. This policy explains what the app stores, where it stores it, and what leaves your phone.
@@ -81,9 +81,10 @@ governed by that service's privacy policy.
 
 ## Deleting your data
 
-You can delete individual readings and bills in the app. To delete everything, clear the app's
-storage in Android settings or uninstall the app. Your data is then removed from your phone. A
-copy may stay in your Google backup until Google replaces or removes it.
+You can delete individual readings and bills in the app, or every reading before a date you
+choose. To delete everything, clear the app's storage in Android settings or uninstall the app.
+Your data is then removed from your phone. A copy may stay in your Google backup until Google
+replaces or removes it.
 
 ## Children
 
